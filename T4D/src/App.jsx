@@ -7,7 +7,7 @@ import GerenteDashboard from "./pages/GerenteDashboard";
 import MecanicoDashboard from "./pages/MecanicoDashboard";
 
 import "bootstrap-icons/font/bootstrap-icons.css";
-
+ // prueba rama Juan_p
 function App() {
 
   const [vista, setVista] = useState("login");
